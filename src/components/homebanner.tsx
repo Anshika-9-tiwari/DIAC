@@ -18,6 +18,8 @@ export default function HomeBanner() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    setFormData({ name: "", address: "", email: "", course: "", contact: "" });
+    // For now, just log the form data
     console.log("Form Data:", formData);
   };
 

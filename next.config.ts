@@ -1,8 +1,10 @@
 /** @type {import('next').NextConfig} */
+
 const nextConfig = {
-  reactStrictMode: true,
   eslint: {
-    ignoreDuringBuilds: true, 
+    // ✅ Disable ESLint errors from breaking the build on Vercel
+    ignoreDuringBuilds: true,
+    
   },
 };
 
