@@ -1,10 +1,9 @@
 /** @type {import('next').NextConfig} */
-
 const nextConfig = {
+  reactStrictMode: true,
+  swcMinify: true,
   eslint: {
-    // ✅ Disable ESLint errors from breaking the build on Vercel
-    ignoreDuringBuilds: true,
-    output: `export`,
+    ignoreDuringBuilds: true, // build fail hone se bachega agar lint errors ho
   },
 };
 
